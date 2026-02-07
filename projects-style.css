@@ -205,6 +205,45 @@ body{
     font-weight: bold;
 }
 
+
+/* Footer */
+footer{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1rem;
+    background-color: #0a192f;
+    color: #c5a059;
+    padding: 20px 5%;
+}
+
+footer a{
+    color: #c5a059;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+footer .social-media {
+    margin-top: 10px;
+}
+
+.fa-facebook, .fa-twitter, .fa-linkedin, .fa-instagram {
+    margin-right: 5px;
+}
+
+.fa-facebook, .fa-twitter, .fa-linkedin{
+    color: #3b5998;
+}
+
+.fa-instagram{
+    color: tomato;
+}
+
+.fa-whatsapp{
+    color: rgba(4, 191, 54, 0.967);
+}
+
 /* Tablet and Smaller Screens */
 @media (max-width: 768px) {
     .projects-grid-container {
