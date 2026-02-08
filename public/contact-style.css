@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0a192f;
+    color: #c5a059;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* Fix the Hero container */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Centers items vertically */
+    padding: 10px 5%;
+    background-color: #0a192f;
+    border-bottom: 1px solid #c5a059;
+}
+
+/* Style the Logo */
+.logo {
+    display: flex;
+    align-items: center; /* Aligns items vertically in the center */
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* Makes the logo circular */
+    object-fit: cover; /* Ensures the image covers the container */
+    margin-right: 10px; /* Space between logo and title */
+}
+
+.logo header {
+    color: #c5a059; /* Color for the site title */
+    font-size: 1.5rem; /* Adjust font size as needed */
+    font-weight: bold;
+}
+
+.hero nav a {
+    color: #c5a059;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+.hero nav a:hover {
+    color: #fff;
+}
+
+
+.contact-section{
+    padding: 50px 5%;
+    background-color: #0a192f;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #c5a059;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.form-section form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    max-width: 500px; /* Limit form width */
+    margin: 0 auto; /* Center the form */
+    padding: 20px;
+    background-color: #1a2a46;
+    border-radius: 10px;
+}
+
+input, textarea{
+    width: 100%; /* Make inputs responsive */
+    padding: 10px;
+    border: 1px solid #c5a059;
+    border-radius: 5px;
+    background-color: #0a192f;
+    color: #c5a059;
+
+}
+
+button{
+    width: 100%; /* Make button responsive */
+    max-width: 200px; /* Max width for button */
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: green;
+    color: #fff;
+    margin: 20px auto 0; /* Center button and add top margin */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+label {
+    color: #c5a059;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.contact-section-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px; /* Add gap between form and info */
+    margin-top: 30px;
+}
+
+.contact-info{
+    line-height: 1.6;
+    text-align: left;
+    padding: 20px;
+    background-color: #1a2a46;
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1rem;
+    background-color: #0a192f;
+    color: #c5a059;
+    padding: 20px 5%;
+}
+
+footer a{
+    color: #c5a059;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+footer .social-media {
+    margin-top: 10px;
+}
+
+.fa-facebook, .fa-twitter, .fa-linkedin, .fa-instagram {
+    margin-right: 5px;
+}
+
+.fa-facebook, .fa-twitter, .fa-linkedin{
+    color: #3b5998;
+}
+
+.fa-instagram{
+    color: tomato;
+}
+
+.fa-whatsapp{
+    color: rgba(4, 191, 54, 0.967);
+}
+
+/* --- Media Queries for Responsiveness --- */
+
+/* Tablet and Smaller Screens */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 10px 2%;
+    }
+
+    .hero .logo {
+        margin-bottom: 10px;
+    }
+
+    .hero nav {
+        display: flex; /* Make nav a flex container */
+        flex-direction: column; /* Stack nav items vertically */
+        width: 100%; /* Take full width */
+        margin-top: 10px; /* Add some space from logo/title */
+    }
+
+    .hero nav a {
+        display: block; /* Make links block level */
+        width: 100%; /* Take full width of nav */
+        margin: 5px 0; /* Adjust margin for stacked links */
+        padding: 8px 0; /* Add padding for touch targets */
+        text-align: center; /* Center the text */
+        border-bottom: 1px solid #c5a059; /* Add a separator */
+    }
+
+    .hero nav a:last-child {
+        border-bottom: none; /* No border on the last item */
+    }
+
+    .contact-section h2 {
+        font-size: 2rem;
+    }
+
+    .contact-section-container {
+        grid-template-columns: 1fr; /* Stack columns */
+    }
+
+    .form-section form {
+        max-width: 100%; /* Form takes full width */
+        margin-bottom: 30px; /* Space between form and info */
+    }
+
+    .contact-info {
+        position: static; /* Remove absolute positioning */
+        left: auto;
+        right: auto;
+        text-align: center;
+    }
+
+    footer {
+        padding: 15px 2%;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    .hero nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero nav a {
+        margin: 5px 0;
+        padding: 8px 0;
+        text-align: center;
+    }
+
+    .logo header {
+        font-size: 1.2rem;
+    }
+
+    .contact-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .contact-info h3 {
+        font-size: 1.5rem;
+    }
+
+    footer .social-media a {
+        display: block;
+        margin: 5px 0;
+        font-size: 1rem;
+    }
+}
+
