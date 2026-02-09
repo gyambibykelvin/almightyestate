@@ -1,3 +1,48 @@
-The purpose of the website to provide information about a building estate company called Almighty Estate. The website is static which means that is does not change dynamically and no login is  required. We collectively have 5 links on the navigation bar which leads to different webpages on the website.
-The Homepage(index):
-This is the main page of the website.
+Static Website Project
+
+Web Development Internship – Codveda Technologies
+
+Overview
+This project is a multi-page static website developed as part of Level 1 of the Web Development Internship at Codveda Technologies.
+The goal of the task was to demonstrate proficiency in fundamental web technologies by building a clean, structured, and responsive static website.
+
+Features
+Multi-page layout (Home, About, Service, Projects, Contact)
+Consistent navigation and footer across all pages
+Responsive design for desktop and mobile devices
+Clean HTML structure and organized CSS styling
+
+Technologies Used
+HTML5
+CSS3
+
+Project Structure
+/
+├── index.html
+├── service.html
+├── project.html
+├── about.html
+├── contact.html
+├── css/
+│   └── style.css
+└── images/
+
+Live Demo
+ Live Site: https://almightyestate-3af8b.web.app
+
+Repository
+ GitHub Repository: https://github.com/gyambibykelvin/almightyestate/edit
+
+Learning Outcomes
+
+Improved understanding of semantic HTML
+Practical experience with CSS layout and responsiveness
+Better project organization and file structuring
+Exposure to deployment and project documentation practices
+
+Status
+Completed — Level 1 Static Website Task
+
+Author
+Kelvin Anane Gyambiby
+Web Development Intern — Codveda Technologies
